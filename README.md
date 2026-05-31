@@ -24,5 +24,4 @@ AI-Guard is an IoT-enabled real-time animal intrusion detection and deterrent sy
 - labels.txt
 
 ## Authors
-Athithya A
-Godson Samuvel K
+Athithya A  
