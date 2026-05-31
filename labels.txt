@@ -1,0 +1,8 @@
+0 Asiatic Lion
+1 Bengal Tiger
+2 Indian Bison
+3 Indian Elephant
+4 Indian Leopard
+5 Indian Giant Squirrel
+6 Sloth Bear
+7 Spotted Deer
